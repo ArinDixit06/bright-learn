@@ -1,0 +1,482 @@
+[
+  {
+    "id": "cbse-math-2019",
+    "title": "CBSE Class 10 Mathematics 2019",
+    "board": "CBSE",
+    "state": null,
+    "subject": "Mathematics",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2019,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "cbse-math-2019-q1", "text": "If x + 7 = 15, the value of x is:", "options": ["6", "7", "8", "9"], "correct": 2, "explanation": "Subtract 7 from both sides to get x = 8." },
+          { "id": "cbse-math-2019-q2", "text": "The zeroes of x^2 - 9 are:", "options": ["3 and 3", "-3 and 3", "0 and 9", "-9 and 9"], "correct": 1, "explanation": "x^2 - 9 = (x - 3)(x + 3), so the zeroes are -3 and 3." },
+          { "id": "cbse-math-2019-q3", "text": "Distance between (0,0) and (3,4) is:", "options": ["4", "5", "6", "7"], "correct": 1, "explanation": "Using distance formula gives sqrt(3^2 + 4^2) = 5." },
+          { "id": "cbse-math-2019-q4", "text": "A probability value can never be:", "options": ["0", "1", "1/2", "3"], "correct": 3, "explanation": "Probability always lies between 0 and 1." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cbse-science-2020",
+    "title": "CBSE Class 10 Science 2020",
+    "board": "CBSE",
+    "state": null,
+    "subject": "Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2020,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "cbse-science-2020-q1", "text": "The functional group in alcohol is:", "options": ["-CHO", "-OH", "-COOH", "-NH2"], "correct": 1, "explanation": "Alcohols contain the hydroxyl group, -OH." },
+          { "id": "cbse-science-2020-q2", "text": "The image formed by a plane mirror is:", "options": ["real and inverted", "virtual and erect", "real and magnified", "virtual and diminished"], "correct": 1, "explanation": "A plane mirror forms a virtual, erect image." },
+          { "id": "cbse-science-2020-q3", "text": "Mendel used which plant for genetics experiments?", "options": ["Rose", "Pea", "Wheat", "Maize"], "correct": 1, "explanation": "Gregor Mendel used pea plants." },
+          { "id": "cbse-science-2020-q4", "text": "SI unit of resistance is:", "options": ["Volt", "Ampere", "Ohm", "Watt"], "correct": 2, "explanation": "Resistance is measured in ohm." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cbse-english-2021",
+    "title": "CBSE Class 12 English 2021",
+    "board": "CBSE",
+    "state": null,
+    "subject": "English",
+    "class": 12,
+    "classLabel": "Class 12",
+    "year": 2021,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "cbse-english-2021-q1", "text": "Choose the correct synonym of 'vital':", "options": ["trivial", "essential", "fragile", "silent"], "correct": 1, "explanation": "Vital means essential or very important." },
+          { "id": "cbse-english-2021-q2", "text": "He has lived here _____ 2018.", "options": ["for", "since", "from", "by"], "correct": 1, "explanation": "A point in time takes 'since'." },
+          { "id": "cbse-english-2021-q3", "text": "The passive voice of 'They completed the project' is:", "options": ["The project completed them.", "The project was completed by them.", "The project is completed by them.", "They were completed by the project."], "correct": 1, "explanation": "The object becomes subject in passive voice." },
+          { "id": "cbse-english-2021-q4", "text": "Choose the antonym of 'optimistic':", "options": ["hopeful", "pessimistic", "cheerful", "brave"], "correct": 1, "explanation": "Pessimistic is the opposite of optimistic." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cbse-hindi-2022",
+    "title": "CBSE Class 10 Hindi 2022",
+    "board": "CBSE",
+    "state": null,
+    "subject": "Hindi",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "cbse-hindi-2022-q1", "text": "'परिश्रम' का सही अर्थ क्या है?", "options": ["आराम", "मेहनत", "खेल", "भोजन"], "correct": 1, "explanation": "परिश्रम का अर्थ मेहनत होता है।" },
+          { "id": "cbse-hindi-2022-q2", "text": "'जल्दी' का विलोम शब्द है:", "options": ["शीघ्र", "विलंब", "तीव्र", "साफ"], "correct": 1, "explanation": "जल्दी का विलोम विलंब होता है।" },
+          { "id": "cbse-hindi-2022-q3", "text": "'विद्यालय' में कौन-सा समास है?", "options": ["तत्पुरुष", "द्वंद्व", "बहुव्रीहि", "अव्ययीभाव"], "correct": 0, "explanation": "विद्यालय तत्पुरुष समास का उदाहरण माना जाता है।" },
+          { "id": "cbse-hindi-2022-q4", "text": "'मैं पुस्तक पढ़ता हूँ' में क्रिया है:", "options": ["मैं", "पुस्तक", "पढ़ता हूँ", "में"], "correct": 2, "explanation": "पढ़ता हूँ क्रिया है।" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cbse-social-science-2023",
+    "title": "CBSE Class 10 Social Science 2023",
+    "board": "CBSE",
+    "state": null,
+    "subject": "Social Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "cbse-sst-2023-q1", "text": "The permanent settlement was introduced in:", "options": ["Punjab", "Bengal", "Bombay", "Madras"], "correct": 1, "explanation": "Permanent Settlement was first introduced in Bengal." },
+          { "id": "cbse-sst-2023-q2", "text": "Which sector is associated with agriculture?", "options": ["Primary", "Secondary", "Tertiary", "Quaternary"], "correct": 0, "explanation": "Agriculture belongs to the primary sector." },
+          { "id": "cbse-sst-2023-q3", "text": "The Lok Sabha is known as the:", "options": ["Upper House", "Lower House", "State House", "Judicial House"], "correct": 1, "explanation": "Lok Sabha is the lower house of Parliament." },
+          { "id": "cbse-sst-2023-q4", "text": "Alluvial soil is most suitable for growing:", "options": ["tea", "cotton", "rice and wheat", "coffee"], "correct": 2, "explanation": "Alluvial soil is highly fertile and supports rice and wheat." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icse-math-2019",
+    "title": "ICSE Class 10 Mathematics 2019",
+    "board": "ICSE",
+    "state": null,
+    "subject": "Mathematics",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2019,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "icse-math-2019-q1", "text": "The HCF of 18 and 24 is:", "options": ["4", "6", "8", "12"], "correct": 1, "explanation": "6 is the highest common factor of 18 and 24." },
+          { "id": "icse-math-2019-q2", "text": "If sin theta = 1, then theta is:", "options": ["0°", "30°", "90°", "180°"], "correct": 2, "explanation": "sin 90° = 1." },
+          { "id": "icse-math-2019-q3", "text": "Mode is the value that occurs:", "options": ["least often", "most often", "twice", "never"], "correct": 1, "explanation": "Mode is the most frequent observation." },
+          { "id": "icse-math-2019-q4", "text": "A tangent to a circle is ______ to the radius at the point of contact.", "options": ["parallel", "perpendicular", "equal", "opposite"], "correct": 1, "explanation": "The tangent is perpendicular to the radius." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icse-science-2020",
+    "title": "ICSE Class 10 Science 2020",
+    "board": "ICSE",
+    "state": null,
+    "subject": "Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2020,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "icse-science-2020-q1", "text": "The pH of a neutral solution is:", "options": ["1", "5", "7", "14"], "correct": 2, "explanation": "A neutral solution has pH 7." },
+          { "id": "icse-science-2020-q2", "text": "The human heart has how many chambers?", "options": ["2", "3", "4", "5"], "correct": 2, "explanation": "The human heart has four chambers." },
+          { "id": "icse-science-2020-q3", "text": "The focal length of a plane mirror is:", "options": ["0", "infinity", "1", "2"], "correct": 1, "explanation": "A plane mirror can be thought of as having infinite focal length." },
+          { "id": "icse-science-2020-q4", "text": "The gas released during photosynthesis is:", "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"], "correct": 1, "explanation": "Plants release oxygen during photosynthesis." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icse-english-2021",
+    "title": "ICSE Class 10 English 2021",
+    "board": "ICSE",
+    "state": null,
+    "subject": "English",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2021,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "icse-english-2021-q1", "text": "Choose the correct spelling:", "options": ["Recieve", "Receive", "Receeve", "Receve"], "correct": 1, "explanation": "Receive is the correct spelling." },
+          { "id": "icse-english-2021-q2", "text": "A person who writes poems is a:", "options": ["novelist", "poet", "critic", "editor"], "correct": 1, "explanation": "A poet writes poems." },
+          { "id": "icse-english-2021-q3", "text": "The phrase 'once in a blue moon' means:", "options": ["very often", "rarely", "angrily", "without warning"], "correct": 1, "explanation": "It means something happens very rarely." },
+          { "id": "icse-english-2021-q4", "text": "Choose the correct sentence:", "options": ["She don't like tea.", "She doesn't likes tea.", "She doesn't like tea.", "She not like tea."], "correct": 2, "explanation": "The correct form is 'She doesn't like tea.'" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icse-history-2022",
+    "title": "ICSE Class 10 History & Civics 2022",
+    "board": "ICSE",
+    "state": null,
+    "subject": "History",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "icse-history-2022-q1", "text": "The Non-Cooperation Movement was launched in:", "options": ["1919", "1920", "1930", "1942"], "correct": 1, "explanation": "It was launched in 1920." },
+          { "id": "icse-history-2022-q2", "text": "The United Nations came into existence in:", "options": ["1945", "1939", "1918", "1950"], "correct": 0, "explanation": "The UN was formed in 1945." },
+          { "id": "icse-history-2022-q3", "text": "The President of India is elected by:", "options": ["citizens directly", "elected representatives", "judges", "army"], "correct": 1, "explanation": "The President is elected by an electoral college of elected representatives." },
+          { "id": "icse-history-2022-q4", "text": "The first war of independence took place in:", "options": ["1857", "1885", "1905", "1947"], "correct": 0, "explanation": "The revolt of 1857 is called the first war of independence." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icse-geography-2023",
+    "title": "ICSE Class 10 Geography 2023",
+    "board": "ICSE",
+    "state": null,
+    "subject": "Geography",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "icse-geography-2023-q1", "text": "Black soil is ideal for:", "options": ["cotton", "tea", "coffee", "jute"], "correct": 0, "explanation": "Black soil is particularly suitable for cotton." },
+          { "id": "icse-geography-2023-q2", "text": "The Tropic of Cancer passes through how many Indian states?", "options": ["6", "8", "10", "12"], "correct": 1, "explanation": "It passes through 8 states." },
+          { "id": "icse-geography-2023-q3", "text": "A map showing relief features is called:", "options": ["political map", "topographical map", "road map", "weather map"], "correct": 1, "explanation": "Topographical maps show relief and terrain features." },
+          { "id": "icse-geography-2023-q4", "text": "The western coastal plain lies between the Western Ghats and the:", "options": ["Arabian Sea", "Bay of Bengal", "Himalayas", "Deccan Plateau"], "correct": 0, "explanation": "It lies between the Western Ghats and the Arabian Sea." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maharashtra-science-2022",
+    "title": "Maharashtra State Board Class 10 Science 2022",
+    "board": "State Board",
+    "state": "Maharashtra",
+    "subject": "Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "mh-sci-2022-q1", "text": "The unit of electric current is:", "options": ["Volt", "Ampere", "Ohm", "Watt"], "correct": 1, "explanation": "Electric current is measured in ampere." },
+          { "id": "mh-sci-2022-q2", "text": "Plants make food by:", "options": ["Respiration", "Photosynthesis", "Digestion", "Transpiration"], "correct": 1, "explanation": "Plants prepare food through photosynthesis." },
+          { "id": "mh-sci-2022-q3", "text": "Which gas is a greenhouse gas?", "options": ["Helium", "Neon", "Carbon dioxide", "Argon"], "correct": 2, "explanation": "Carbon dioxide contributes to the greenhouse effect." },
+          { "id": "mh-sci-2022-q4", "text": "A material that resists current is called:", "options": ["Conductor", "Insulator", "Circuit", "Terminal"], "correct": 1, "explanation": "Insulators resist the flow of current." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maharashtra-math-2023",
+    "title": "Maharashtra State Board Class 10 Mathematics 2023",
+    "board": "State Board",
+    "state": "Maharashtra",
+    "subject": "Mathematics",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "mh-math-2023-q1", "text": "If the ratio of 12 and 18 is simplified, it becomes:", "options": ["2:3", "3:2", "6:9", "4:6"], "correct": 0, "explanation": "12:18 simplifies to 2:3." },
+          { "id": "mh-math-2023-q2", "text": "The sum of first 5 natural numbers is:", "options": ["10", "15", "20", "25"], "correct": 1, "explanation": "1 + 2 + 3 + 4 + 5 = 15." },
+          { "id": "mh-math-2023-q3", "text": "Value of pi correct to two decimal places is:", "options": ["3.12", "3.14", "3.16", "3.18"], "correct": 1, "explanation": "pi is approximately 3.14." },
+          { "id": "mh-math-2023-q4", "text": "A triangle with all equal sides is:", "options": ["isosceles", "scalene", "equilateral", "right"], "correct": 2, "explanation": "An equilateral triangle has all equal sides." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "up-english-2022",
+    "title": "UP Board Class 10 English 2022",
+    "board": "State Board",
+    "state": "Uttar Pradesh",
+    "subject": "English",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 70,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "up-eng-2022-q1", "text": "Choose the correct article: ___ umbrella", "options": ["a", "an", "the", "no article"], "correct": 1, "explanation": "Umbrella begins with a vowel sound, so 'an' is used." },
+          { "id": "up-eng-2022-q2", "text": "The plural of 'child' is:", "options": ["childs", "children", "childes", "child"], "correct": 1, "explanation": "Children is the correct plural form." },
+          { "id": "up-eng-2022-q3", "text": "The opposite of 'ancient' is:", "options": ["old", "modern", "historic", "aged"], "correct": 1, "explanation": "Modern is the opposite of ancient." },
+          { "id": "up-eng-2022-q4", "text": "She _____ to school every day.", "options": ["go", "going", "goes", "gone"], "correct": 2, "explanation": "With singular subject 'She', the verb is 'goes'." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "up-social-science-2023",
+    "title": "UP Board Class 10 Social Science 2023",
+    "board": "State Board",
+    "state": "Uttar Pradesh",
+    "subject": "Social Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 70,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "up-sst-2023-q1", "text": "The Constitution of India came into effect on:", "options": ["15 August 1947", "26 January 1950", "2 October 1948", "26 November 1949"], "correct": 1, "explanation": "The Constitution came into force on 26 January 1950." },
+          { "id": "up-sst-2023-q2", "text": "The Green Revolution is associated with increase in:", "options": ["coal production", "food grain production", "exports", "literacy"], "correct": 1, "explanation": "Green Revolution improved food grain production." },
+          { "id": "up-sst-2023-q3", "text": "A market where many sellers and buyers trade is:", "options": ["monopoly", "oligopoly", "perfect competition", "barter"], "correct": 2, "explanation": "Perfect competition involves many buyers and sellers." },
+          { "id": "up-sst-2023-q4", "text": "The Ganga plain is an example of:", "options": ["plateau", "desert", "plain", "mountain"], "correct": 2, "explanation": "The Ganga plain is a large fertile plain." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tamilnadu-science-2022",
+    "title": "Tamil Nadu State Board Class 10 Science 2022",
+    "board": "State Board",
+    "state": "Tamil Nadu",
+    "subject": "Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 75,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "tn-sci-2022-q1", "text": "The atomic number of oxygen is:", "options": ["6", "7", "8", "9"], "correct": 2, "explanation": "Oxygen has atomic number 8." },
+          { "id": "tn-sci-2022-q2", "text": "A convex lens is thicker at the:", "options": ["edges", "centre", "top", "bottom"], "correct": 1, "explanation": "A convex lens is thicker at the centre." },
+          { "id": "tn-sci-2022-q3", "text": "The process of conversion of liquid into vapour is called:", "options": ["condensation", "evaporation", "sublimation", "fusion"], "correct": 1, "explanation": "Evaporation changes liquid into vapour." },
+          { "id": "tn-sci-2022-q4", "text": "A balanced diet must contain:", "options": ["only carbohydrates", "only proteins", "all nutrients in proper proportion", "only fats"], "correct": 2, "explanation": "A balanced diet contains all major nutrients in proper amounts." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tamilnadu-math-2023",
+    "title": "Tamil Nadu State Board Class 10 Mathematics 2023",
+    "board": "State Board",
+    "state": "Tamil Nadu",
+    "subject": "Mathematics",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 75,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "tn-math-2023-q1", "text": "The value of 2^3 is:", "options": ["6", "8", "9", "12"], "correct": 1, "explanation": "2 cubed equals 8." },
+          { "id": "tn-math-2023-q2", "text": "A line which cuts a circle at two distinct points is called:", "options": ["tangent", "radius", "secant", "diameter"], "correct": 2, "explanation": "A secant intersects a circle at two points." },
+          { "id": "tn-math-2023-q3", "text": "Mean of 2, 4, 6, 8 is:", "options": ["4", "5", "6", "7"], "correct": 1, "explanation": "Mean = (2+4+6+8)/4 = 5." },
+          { "id": "tn-math-2023-q4", "text": "The angle in a semicircle is:", "options": ["45°", "60°", "90°", "180°"], "correct": 2, "explanation": "An angle in a semicircle is a right angle." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rajasthan-hindi-2022",
+    "title": "Rajasthan Board Class 10 Hindi 2022",
+    "board": "State Board",
+    "state": "Rajasthan",
+    "subject": "Hindi",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "rj-hindi-2022-q1", "text": "'साहस' का पर्यायवाची शब्द है:", "options": ["भय", "हिम्मत", "दुःख", "लाभ"], "correct": 1, "explanation": "साहस का पर्यायवाची हिम्मत है।" },
+          { "id": "rj-hindi-2022-q2", "text": "'अंधकार' का विलोम है:", "options": ["रात", "प्रकाश", "छाया", "नींद"], "correct": 1, "explanation": "अंधकार का विलोम प्रकाश है।" },
+          { "id": "rj-hindi-2022-q3", "text": "'राम स्कूल जाता है' वाक्य में कर्ता है:", "options": ["राम", "स्कूल", "जाता है", "है"], "correct": 0, "explanation": "राम कर्ता है।" },
+          { "id": "rj-hindi-2022-q4", "text": "'नदी' शब्द का लिंग है:", "options": ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "दोनों"], "correct": 1, "explanation": "नदी स्त्रीलिंग शब्द है।" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rajasthan-science-2023",
+    "title": "Rajasthan Board Class 10 Science 2023",
+    "board": "State Board",
+    "state": "Rajasthan",
+    "subject": "Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "rj-sci-2023-q1", "text": "The boiling point of water is:", "options": ["0°C", "50°C", "100°C", "150°C"], "correct": 2, "explanation": "Pure water boils at 100°C at standard pressure." },
+          { "id": "rj-sci-2023-q2", "text": "Which organ purifies blood in the human body?", "options": ["Lungs", "Kidney", "Heart", "Liver"], "correct": 1, "explanation": "Kidneys filter and purify blood." },
+          { "id": "rj-sci-2023-q3", "text": "A concave mirror is used in headlights because it:", "options": ["absorbs light", "produces parallel rays", "refracts light", "splits colours"], "correct": 1, "explanation": "A concave mirror can produce a parallel beam." },
+          { "id": "rj-sci-2023-q4", "text": "The smallest unit of life is the:", "options": ["atom", "cell", "molecule", "tissue"], "correct": 1, "explanation": "The cell is the basic structural and functional unit of life." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karnataka-english-2022",
+    "title": "Karnataka State Board Class 10 English 2022",
+    "board": "State Board",
+    "state": "Karnataka",
+    "subject": "English",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2022,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "ka-eng-2022-q1", "text": "Choose the correctly punctuated sentence:", "options": ["What a beautiful day.", "What a beautiful day!", "What a beautiful day?", "What a beautiful day,"], "correct": 1, "explanation": "An exclamation sentence ends with an exclamation mark." },
+          { "id": "ka-eng-2022-q2", "text": "The past tense of 'write' is:", "options": ["writed", "written", "wrote", "writing"], "correct": 2, "explanation": "The simple past of write is wrote." },
+          { "id": "ka-eng-2022-q3", "text": "Choose the correct indirect speech: He said, 'I am tired.'", "options": ["He said that I am tired.", "He said that he was tired.", "He said that he is tired.", "He told that he tired."], "correct": 1, "explanation": "The tense shifts to past in reported speech." },
+          { "id": "ka-eng-2022-q4", "text": "A story that teaches a moral lesson is a:", "options": ["novel", "ballad", "fable", "memoir"], "correct": 2, "explanation": "A fable is a short story with a moral." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "karnataka-social-science-2023",
+    "title": "Karnataka State Board Class 10 Social Science 2023",
+    "board": "State Board",
+    "state": "Karnataka",
+    "subject": "Social Science",
+    "class": 10,
+    "classLabel": "Class 10",
+    "year": 2023,
+    "duration_minutes": 180,
+    "total_marks": 80,
+    "sections": [
+      {
+        "name": "Section A",
+        "type": "mcq",
+        "questions": [
+          { "id": "ka-sst-2023-q1", "text": "The Vijayanagara Empire flourished in:", "options": ["North India", "South India", "East India", "West India"], "correct": 1, "explanation": "The Vijayanagara Empire was a major South Indian empire." },
+          { "id": "ka-sst-2023-q2", "text": "Inflation refers to a rise in:", "options": ["employment", "prices", "exports", "rainfall"], "correct": 1, "explanation": "Inflation means a general rise in prices." },
+          { "id": "ka-sst-2023-q3", "text": "The Chief Minister is the head of the:", "options": ["Judiciary", "State Executive", "Parliament", "Election Commission"], "correct": 1, "explanation": "The Chief Minister heads the state executive." },
+          { "id": "ka-sst-2023-q4", "text": "Red soil is commonly found in:", "options": ["desert regions only", "peninsular plateau", "Himalayas only", "delta regions only"], "correct": 1, "explanation": "Red soil is common in the peninsular plateau." }
+        ]
+      }
+    ]
+  }
+]
