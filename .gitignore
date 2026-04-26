@@ -5,3 +5,5 @@ dist
 .DS_Store
 .env
 .gitconfig_sandbox
+exam_papers/
+scraper.log
